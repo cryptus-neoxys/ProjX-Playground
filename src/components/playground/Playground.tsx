@@ -484,6 +484,7 @@ export default function Playground({
     config.description,
     config.settings,
     config.show_qr,
+    agentAttributes.attributes,
     localParticipant,
     name,
     roomState,
